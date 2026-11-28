@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;display=swap');
+      .headline { font-family: 'Outfit', sans-serif; font-weight: 800; fill: #3B2C56; }
+      .headline-accent { font-family: 'Outfit', sans-serif; font-weight: 800; fill: #F0664A; }
+      .subline { font-family: 'Outfit', sans-serif; font-weight: 400; fill: #3B2C56; }
+      .bullet { font-family: 'Outfit', sans-serif; font-weight: 600; fill: #3B2C56; }
+      .cta { font-family: 'Outfit', sans-serif; font-weight: 700; fill: #F3EEE9; }
+      .tag { font-family: 'Outfit', sans-serif; font-weight: 700; fill: #F0664A; }
+    </style>
+    <clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath>
+  </defs>
+
+  <!-- Light cream background -->
+  <rect width="1200" height="675" fill="#F3EEE9"/>
+
+  <!-- Decorative coral accent bar, top right -->
+  <rect x="1020" y="0" width="180" height="10" fill="#F0664A"/>
+
+  <!-- Official Doppio logo, verbatim, unaltered -->
+  <svg x="64" y="44" width="330" height="100" viewBox="0 0 330 100">
+    <defs><clipPath id="y2"><circle cx="42" cy="46" r="26"/></clipPath></defs>
+    <circle cx="42" cy="46" r="26" fill="#3B2C56"/>
+    <circle cx="62" cy="58" r="22" fill="#F0664A"/>
+    <circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y2)"/>
+    <text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#3B2C56">Dop<tspan fill="#F0664A">p</tspan>io</text>
+  </svg>
+
+  <!-- Eyebrow tag -->
+  <text x="64" y="212" class="tag" font-size="24" letter-spacing="3">AI NOTE TAKER FOR MEETINGS</text>
+
+  <!-- Headline -->
+  <text x="64" y="292" class="headline" font-size="72">Never take meeting</text>
+  <text x="64" y="372" class="headline" font-size="72">notes <tspan class="headline-accent">again.</tspan></text>
+
+  <!-- Subline -->
+  <text x="64" y="432" class="subline" font-size="27">Doppio listens, transcribes &amp; summarises in 60+ languages —</text>
+  <text x="64" y="468" class="subline" font-size="27">even Bangla + English mid-sentence.</text>
+
+  <!-- Bullets: 2 x 2 grid -->
+  <g>
+    <circle cx="80" cy="528" r="13" fill="#F0664A"/>
+    <text x="80" y="533" font-family="Outfit" font-weight="700" font-size="16" fill="#F3EEE9" text-anchor="middle">✓</text>
+    <text x="104" y="535" class="bullet" font-size="24">No bot joins</text>
+
+    <circle cx="640" cy="528" r="13" fill="#F0664A"/>
+    <text x="640" y="533" font-family="Outfit" font-weight="700" font-size="16" fill="#F3EEE9" text-anchor="middle">✓</text>
+    <text x="664" y="535" class="bullet" font-size="24">Audio never stored</text>
+
+    <circle cx="80" cy="580" r="13" fill="#F0664A"/>
+    <text x="80" y="585" font-family="Outfit" font-weight="700" font-size="16" fill="#F3EEE9" text-anchor="middle">✓</text>
+    <text x="104" y="587" class="bullet" font-size="24">Summary + action items right after</text>
+
+    <circle cx="640" cy="580" r="13" fill="#F0664A"/>
+    <text x="640" y="585" font-family="Outfit" font-weight="700" font-size="16" fill="#F3EEE9" text-anchor="middle">✓</text>
+    <text x="664" y="587" class="bullet" font-size="24">Free 2 hours a month, no card</text>
+  </g>
+
+  <!-- CTA pill -->
+  <rect x="64" y="604" width="452" height="44" rx="22" fill="#3B2C56"/>
+  <text x="290" y="633" class="cta" font-size="22" text-anchor="middle">Try free: heydoppio.com/?ref=makefun</text>
+
+  <!-- Small coral dot flourish, bottom right -->
+  <circle cx="1120" cy="628" r="10" fill="#F0664A"/>
+  <circle cx="1092" cy="628" r="10" fill="#F4A47E"/>
+</svg>
